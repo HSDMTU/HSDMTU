@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" role="img" aria-label="HSDMTU profile scan">
+<title>HSDMTU · profile scan</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono','Courier New',monospace;font-weight:600}
+.ln{opacity:0;animation:in .35s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.scan{animation:scan 3.2s linear infinite}
+@keyframes scan{from{transform:translateY(0)}to{transform:translateY(300px)}}
+.glow{animation:glow 2.4s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.75}to{opacity:1}}
+.live{animation:live 1.4s ease-in-out infinite}
+@keyframes live{0%,100%{opacity:1}50%{opacity:.25}}
+.bar{transform-box:fill-box;transform-origin:0 50%;transform:scaleX(0);animation:bar 1.2s ease-out forwards}
+@keyframes bar{to{transform:scaleX(1)}}
+</style>
+<defs><linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00ff99"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
+<linearGradient id="sl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00ff99" stop-opacity="0"/><stop offset=".85" stop-color="#00ff99" stop-opacity=".16"/><stop offset="1" stop-color="#00ff99" stop-opacity=".55"/></linearGradient>
+<filter id="gl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="lp"><rect x="24" y="60" width="300" height="296" rx="8"/></clipPath>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#00ff99" stroke-opacity=".06"/></pattern></defs>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#05080a" stroke="#1f2a24" stroke-width="2"/>
+<rect x="1" y="1" width="918" height="38" rx="14" fill="#0b1210"/><rect x="1" y="26" width="918" height="13" fill="#0b1210"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f56"/><circle cx="44" cy="20" r="6" fill="#ffbd2e"/><circle cx="64" cy="20" r="6" fill="#27c93f"/>
+<text x="460.0" y="25" font-size="13" fill="#8b949e" text-anchor="middle">hsdmtu@github ~ $ ./profile-scan --live</text>
+<g class="live"><circle cx="858" cy="20" r="4.5" fill="#00ff99"/></g><text x="868" y="25" font-size="12" fill="#00ff99">LIVE</text>
+<rect x="24" y="60" width="300" height="296" rx="8" fill="url(#grid)" stroke="#1f2a24"/>
+<text x="36" y="80" font-size="11" fill="#5b6b63" letter-spacing="2">VISUAL.MAP</text>
+<g clip-path="url(#lp)">
+<text class="ln" x="66" y="118" font-size="12.5" fill="url(#ag)" xml:space="preserve" filter="url(#gl)" style="animation-delay:0.20s">██╗  ██╗███████╗██████╗ </text>
+<text class="ln" x="66" y="133" font-size="12.5" fill="url(#ag)" xml:space="preserve" filter="url(#gl)" style="animation-delay:0.27s">██║  ██║██╔════╝██╔══██╗</text>
+<text class="ln" x="66" y="148" font-size="12.5" fill="url(#ag)" xml:space="preserve" filter="url(#gl)" style="animation-delay:0.34s">███████║███████╗██║  ██║</text>
+<text class="ln" x="66" y="163" font-size="12.5" fill="url(#ag)" xml:space="preserve" filter="url(#gl)" style="animation-delay:0.41s">██╔══██║╚════██║██║  ██║</text>
+<text class="ln" x="66" y="178" font-size="12.5" fill="url(#ag)" xml:space="preserve" filter="url(#gl)" style="animation-delay:0.48s">██║  ██║███████║██████╔╝</text>
+<text class="ln" x="66" y="193" font-size="12.5" fill="url(#ag)" xml:space="preserve" filter="url(#gl)" style="animation-delay:0.55s">╚═╝  ╚═╝╚══════╝╚═════╝ </text>
+<text class="ln" x="66" y="223" font-size="12.5" fill="url(#ag)" xml:space="preserve" filter="url(#gl)" style="animation-delay:0.69s">███╗   ███╗████████╗██╗   ██╗</text>
+<text class="ln" x="66" y="238" font-size="12.5" fill="url(#ag)" xml:space="preserve" filter="url(#gl)" style="animation-delay:0.76s">████╗ ████║╚══██╔══╝██║   ██║</text>
+<text class="ln" x="66" y="253" font-size="12.5" fill="url(#ag)" xml:space="preserve" filter="url(#gl)" style="animation-delay:0.83s">██╔████╔██║   ██║   ██║   ██║</text>
+<text class="ln" x="66" y="268" font-size="12.5" fill="url(#ag)" xml:space="preserve" filter="url(#gl)" style="animation-delay:0.90s">██║╚██╔╝██║   ██║   ██║   ██║</text>
+<text class="ln" x="66" y="283" font-size="12.5" fill="url(#ag)" xml:space="preserve" filter="url(#gl)" style="animation-delay:0.97s">██║ ╚═╝ ██║   ██║   ╚██████╔╝</text>
+<text class="ln" x="66" y="298" font-size="12.5" fill="url(#ag)" xml:space="preserve" filter="url(#gl)" style="animation-delay:1.04s">╚═╝     ╚═╝   ╚═╝    ╚═════╝ </text>
+<rect class="scan" x="24" y="0" width="300" height="60" fill="url(#sl)"/></g>
+<text x="36" y="342" font-size="11" fill="#5b6b63">scan: <tspan fill="#00ff99">OK</tspan> · nodes: 2 · signal <tspan fill="#00ff99">▮▮▮▮▯</tspan></text>
+<rect x="340" y="60" width="556" height="296" rx="8" fill="#070c0a" stroke="#1f2a24"/>
+<text x="356" y="80" font-size="11" fill="#5b6b63" letter-spacing="2">SYSTEM.INFO</text>
+<g class="ln" style="animation-delay:1.00s"><text x="356" y="106" font-size="13" fill="#00e5ff">Subject</text><line x1="417" y1="102" x2="512" y2="102" stroke="#5b6b63" stroke-dasharray="1 4"/><text x="522" y="106" font-size="13" fill="#e6edf3">HSD Malatya Turgut Özal Üniversitesi</text></g>
+<g class="ln" style="animation-delay:1.18s"><text x="356" y="128" font-size="13" fill="#00e5ff">Handle</text><line x1="409" y1="124" x2="512" y2="124" stroke="#5b6b63" stroke-dasharray="1 4"/><text x="522" y="128" font-size="13" fill="#e6edf3">@hsdmtu</text></g>
+<g class="ln" style="animation-delay:1.36s"><text x="356" y="150" font-size="13" fill="#00e5ff">Role</text><line x1="393" y1="146" x2="512" y2="146" stroke="#5b6b63" stroke-dasharray="1 4"/><text x="522" y="150" font-size="13" fill="#e6edf3">Huawei Student Developers · Proje Komitesi</text></g>
+<g class="ln" style="animation-delay:1.54s"><text x="356" y="172" font-size="13" fill="#00e5ff">Status</text><line x1="409" y1="168" x2="512" y2="168" stroke="#5b6b63" stroke-dasharray="1 4"/><text x="522" y="172" font-size="13" fill="#e6edf3">Building | Learning | Shipping</text></g>
+<g class="ln" style="animation-delay:1.72s"><text x="356" y="194" font-size="13" fill="#00e5ff">Focus</text><line x1="401" y1="190" x2="512" y2="190" stroke="#5b6b63" stroke-dasharray="1 4"/><text x="522" y="194" font-size="13" fill="#e6edf3">AI · Web · Mobile · IoT · CTF</text></g>
+<g class="ln" style="animation-delay:1.90s"><text x="356" y="216" font-size="13" fill="#00e5ff">Repositories</text><line x1="458" y1="212" x2="512" y2="212" stroke="#5b6b63" stroke-dasharray="1 4"/><text x="522" y="216" font-size="13" fill="#e6edf3">2</text></g>
+<g class="ln" style="animation-delay:2.08s"><text x="356" y="238" font-size="13" fill="#00e5ff">Contributions</text><line x1="467" y1="234" x2="512" y2="234" stroke="#5b6b63" stroke-dasharray="1 4"/><text x="522" y="238" font-size="13" fill="#e6edf3">6</text></g>
+<g class="ln" style="animation-delay:2.26s"><text x="356" y="260" font-size="13" fill="#00e5ff">Followers</text><line x1="434" y1="256" x2="512" y2="256" stroke="#5b6b63" stroke-dasharray="1 4"/><text x="522" y="260" font-size="13" fill="#e6edf3">4</text></g>
+<g class="ln" style="animation-delay:2.44s"><text x="356" y="282" font-size="13" fill="#00e5ff">Active Days</text><line x1="450" y1="278" x2="512" y2="278" stroke="#5b6b63" stroke-dasharray="1 4"/><text x="522" y="282" font-size="13" fill="#e6edf3">3</text></g>
+<g class="ln" style="animation-delay:2.62s"><text x="356" y="304" font-size="13" fill="#00e5ff">Contact</text><line x1="417" y1="300" x2="512" y2="300" stroke="#5b6b63" stroke-dasharray="1 4"/><text x="522" y="304" font-size="13" fill="#e6edf3">github.com/hsdmtu</text></g>
+<g class="ln" style="animation-delay:2.80s"><text x="356" y="336" font-size="13" fill="#00ff99">hsdmtu@github:~$</text><rect class="blink" x="496" y="324" width="8" height="15" fill="#00ff99"/></g>
+</svg>

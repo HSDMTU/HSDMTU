@@ -26,10 +26,7 @@
 
   <!-- Animated Maintainer Terminal Scan Widget -->
   <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/system-scan?username=hsdmtu&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F340207793%3Fu%3Df0e1fec3cebe5e5ca29a5195b0236865dbd8b614%26v%3D4&style=terminal&v=oss-system-scan-1&mode=light" />
-      <img src="https://www.gitskins.com/api/section/system-scan?username=hsdmtu&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F340207793%3Fu%3Df0e1fec3cebe5e5ca29a5195b0236865dbd8b614%26v%3D4&style=terminal&v=oss-system-scan-1&mode=dark" width="920" alt="HSD Malatya Turgut Özal Üniversitesi animated maintainer system scan" />
-    </picture>
+    <img src="./assets/system-scan.svg" width="920" alt="HSD Malatya Turgut Özal Üniversitesi animated profile system scan" />
   </p>
 
 </div>
