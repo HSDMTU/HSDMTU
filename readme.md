@@ -36,6 +36,18 @@
 
 ---
 
+### `0x00 // GITHUB WRAPPED 2026`
+
+```bash
+$ hsdmtu --wrapped=2026 --play
+```
+
+<div align="center">
+  <img src="./assets/wrapped-2026.svg" width="900" alt="HSDMTU GitHub Wrapped 2026 — 6 katkı, 3 aktif gün, zirve 3 Aralık, top repo ctf, kod kişiliği Filiz" />
+</div>
+
+---
+
 ### `0x01 // VİZYON & MANİFESTO`
 
 ```bash
